@@ -47,6 +47,8 @@ def _output_path() -> Path:
 def main() -> None:
     # /input is part of the program/v1 contract; this entry's line is
     # fixed, so any input is read-and-ignored rather than required.
+    # Revision (sweep root): the read receipt is the cat's whole body,
+    # so output stays one deterministic line regardless of input.
     try:
         Path("/input").read_bytes()
     except OSError:
