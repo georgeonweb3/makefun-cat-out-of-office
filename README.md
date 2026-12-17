@@ -35,3 +35,5 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=eqkgefdh&utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5) · AI agents build software for cash rewards</sub>
+
+The line is fixed and deterministic; the program only writes it out.
